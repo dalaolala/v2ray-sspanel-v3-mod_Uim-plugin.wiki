@@ -16,7 +16,7 @@ systemctl disable firewalld.service
 cd /www/wwwroot/sspanel
 yum update -y && yum install git -y
 git clone -b dev https://github.com/v2rayv3/ss-panel-v3-mod_Uim.git tmp && mv tmp/.git . && rm -rf tmp && git reset --hard
-cp config/.config.php.example config/.config.php
+cp config/.config.example.php config/.config.php
 chown -R root:root *
 chmod -R 755 *
 chown -R www:www storage
