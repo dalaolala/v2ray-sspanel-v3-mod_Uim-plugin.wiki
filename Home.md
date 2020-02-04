@@ -1,4 +1,4 @@
-#### 后端安装
+#### install UI
 ```
 mkdir v2raypanel  &&  \
 cd v2raypanel && \
@@ -7,7 +7,7 @@ chmod +x install.sh && \
 bash install.sh
 ```
 
-#### 前端安装
+#### install panel
 ```
 cd /www/wwwroot/sspanel
 yum update -y && yum install git -y
@@ -27,3 +27,20 @@ location / {
     try_files $uri /index.php$is_args$args;
 }
 ```
+
+#### Config Database Download sql file(glzjin_all.sql) from /www/wwwroot/sspanel/sql/ then import to mysql database
+
+#### Final things
+```
+php xcat createAdmin
+php xcat syncusers
+php xcat initQQWry
+php xcat resetTraffic
+php xcat initdownload
+```
+
+#### remove some disable fuction in php about bt-panel
+
+for example: system proc_open proc_get_status  putenv()
+
+remove it!
