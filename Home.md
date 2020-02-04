@@ -53,3 +53,8 @@ remove it!
 */1 * * * * php /wwwroot/xcat checkjob
 */1 * * * * php /wwwroot/xcat syncnode
 ```
+
+
+via:
+1、https://github.com/NS-Sp4ce/V2Ray-With-SSpanel
+2、https://moesakura.world/archives/sspanel-v2ray-docker
