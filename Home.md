@@ -40,7 +40,15 @@ php xcat initdownload
 ```
 
 #### remove some disable fuction in php about bt-panel
-
+```
 for example: system proc_open proc_get_status  putenv()
-
+```
 remove it!
+
+#### add crontab 
+```
+30 22 * * * php /wwwroot/xcat sendDiaryMail
+0 0 * * * php -n /wwwroot/xcat dailyjob
+*/1 * * * * php /wwwroot/xcat checkjob
+*/1 * * * * php /wwwroot/xcat syncnode
+```
