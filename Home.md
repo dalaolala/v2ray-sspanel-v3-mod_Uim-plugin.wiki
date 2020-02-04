@@ -5,6 +5,10 @@ cd v2raypanel && \
 curl https://raw.githubusercontent.com/dalaolala/v2ray-sspanel-v3-mod_Uim-plugin/master/install.sh -o install.sh && \
 chmod +x install.sh && \
 bash install.sh
+
+systemctl status firewalld.service
+systemctl stop firewalld.service	
+systemctl disable firewalld.service		
 ```
 
 #### install panel
