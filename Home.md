@@ -1,4 +1,4 @@
-#### install UI
+#### install Server about v2ray
 ```
 mkdir v2raypanel  &&  \
 cd v2raypanel && \
