@@ -40,8 +40,9 @@ php xcat initdownload
 ```
 
 #### remove some disable fuction in php about bt-panel
+for example: 
 ```
-for example: system proc_open proc_get_status  putenv()
+system proc_open proc_get_status  putenv()
 ```
 remove it!
 
