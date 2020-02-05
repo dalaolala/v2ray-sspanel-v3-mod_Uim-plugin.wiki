@@ -60,5 +60,6 @@ remove it!
 
 
 via:
-1、https://github.com/NS-Sp4ce/V2Ray-With-SSpanel
-2、https://moesakura.world/archives/sspanel-v2ray-docker
+1、https://github.com/NS-Sp4ce/V2Ray-With-SSpanel <br>
+2、https://moesakura.world/archives/sspanel-v2ray-docker <br>
+3、https://github.com/v2rayv3/pay-v2ray-sspanel-v3-mod_Uim-plugin/wiki
