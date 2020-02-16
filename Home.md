@@ -10,6 +10,8 @@ systemctl status firewalld.service
 systemctl stop firewalld.service	
 systemctl disable firewalld.service		
 ```
+注意：此脚本在有ipv6情况下会不好用
+需要在面板处的ip地址改为ipv6地址
 
 #### install panel
 ```
