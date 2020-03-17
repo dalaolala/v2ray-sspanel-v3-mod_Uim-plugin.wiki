@@ -5,15 +5,18 @@
 
 节点地址写法 以下是节点地址的基本格式：
 
+```
 没有CDN的域名或者IP;外部端口;;协议层;附加协议;额外参数
+```
 
 额外参数：
 
 额外参数使用 "|" 来分隔。
 
-path 为访问路径
-server 为 TLS 域名和用于当节点藏在 CDN 后时覆盖第一个地址
-host 用于定义 headers 配置示例：
+* path 为访问路径
+* server 为 TLS 域名和用于当节点藏在 CDN 后时覆盖第一个地址
+* host 用于定义 headers 
+配置示例：
 ```
 // ws
 没有CDN的域名或IP;端口;;ws;;path=/hls/cctv5phd.m3u8
