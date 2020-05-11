@@ -5,3 +5,5 @@ xxxxx.com;10550;16;ws;;path=/xxxxx|host=oxxxx.com|outside_port=中转端口|rela
 ```
 
 其他写法自行添加 前提：已经将中转ip通过iptables、socat、brook等方法完成中转落地
+
+如果不修改节点信息，小火箭打开【允许不安全】，同时peer填写 域名信息
